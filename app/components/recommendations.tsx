@@ -8,28 +8,28 @@ interface RecommendationsProps {
 const games = [
   {
     title: 'Doom Eternal',
-    cover: 'https://images.unsplash.com/photo-1718175900972-e8d5ea22ad11?w=400',
+    cover: 'app/images/doom.jpg',
     genre: 'Action',
     rating: 5,
     price: '$19.99',
   },
   {
     title: 'Elden Ring',
-    cover: 'https://images.unsplash.com/photo-1774060526585-19be7b4af255?w=400',
+    cover: 'app/images/eldenring.jpg',
     genre: 'RPG',
     rating: 5,
     price: '$39.99',
   },
   {
     title: 'Devil May Cry 5',
-    cover: 'https://images.unsplash.com/photo-1762217235227-68f0f5c72747?w=400',
+    cover: 'app/images/devilmaycry5.jpg',
     genre: 'Action',
     rating: 4,
     price: '$14.99',
   },
   {
     title: 'Armored Core VI',
-    cover: 'https://images.unsplash.com/photo-1580045235733-0bc45cd279ce?w=400',
+    cover: 'app/images/armoredcore6.jpg',
     genre: 'Action',
     rating: 5,
     price: '$49.99',

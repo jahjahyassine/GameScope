@@ -67,7 +67,7 @@ export function SearchDemo({ isMobile }: SearchDemoProps) {
           {/* Cover Art */}
           <div className={isMobile ? 'w-full h-48' : 'w-64 h-auto'}>
             <ImageWithFallback 
-              src="https://images.unsplash.com/photo-1661715328971-83cd2179df82?w=400" 
+              src="app/images/cp.jpg" 
               alt="Cyberpunk 2077"
               className="w-full h-full object-cover"
             />

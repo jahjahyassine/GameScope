@@ -1,15 +1,15 @@
 import { ImageWithFallback } from './figma/ImageWithFallback';
+import doomCover from '../images/doom.jpg'; 
+import eldenringCover from '../images/eldenring.jpg';
+import devilMayCryCover from '../images/devilmaycry5.jpg';
+import armoredCoreCover from '../images/armoredcore6.jpg';
 
 interface HeroProps {
   isMobile: boolean;
 }
 
 const gameCovers = [
-  'https://images.unsplash.com/photo-1661715328971-83cd2179df82?w=400',
-  'https://images.unsplash.com/photo-1582339980338-c4adc193bd12?w=400',
-  'https://images.unsplash.com/photo-1762441112136-4dfc6edf58e8?w=400',
-  'https://images.unsplash.com/photo-1774060526585-19be7b4af255?w=400',
-  'https://images.unsplash.com/photo-1718175900972-e8d5ea22ad11?w=400',
+  doomCover, eldenringCover, devilMayCryCover, armoredCoreCover
 ];
 
 export function Hero({ isMobile }: HeroProps) {
