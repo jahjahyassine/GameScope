@@ -1,1 +1,10 @@
+<<<<<<< HEAD
 node_modules
+=======
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+>>>>>>> 9df0eeacb2d628f386e56f705243b2058bb2816b
